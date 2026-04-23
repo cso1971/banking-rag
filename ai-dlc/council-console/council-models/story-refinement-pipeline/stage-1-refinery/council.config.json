@@ -1,0 +1,23 @@
+{
+  "maxRounds": 2,
+  "teammateMode": "in-process",
+  "model": "sonnet",
+  "requirePlanApproval": true,
+  "agents": {
+    "coordinator": {
+      "promptFile": "agents/story-analyst.md"
+    },
+    "teammates": [
+      {
+        "name": "Code Archaeologist",
+        "promptFile": "agents/code-archaeologist.md"
+      },
+      {
+        "name": "Acceptance Gate",
+        "promptFile": "agents/acceptance-gate.md"
+      }
+    ]
+  },
+  "logDir": "council-log",
+  "additionalDirs": ["../../../../../"]
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "input": "",
+    "expected": ""
+  },
+  {
+    "input": "hello world",
+    "expected": "hello-world"
+  },
+  {
+    "input": "Hello World",
+    "expected": "hello-world"
+  },
+  {
+    "input": "Implementare Invoicing.Api",
+    "expected": "implementare-invoicing-api"
+  },
+  {
+    "input": "Voglio migrare council-console-server a .NET 10",
+    "expected": "voglio-migrare-council-console-server-a-net-10"
+  },
+  {
+    "input": "Caffè, perché l'architettura è così",
+    "expected": "caffe-perche-l-architettura-e-cosi"
+  },
+  {
+    "input": "!!!special---chars @#$% test!!!",
+    "expected": "special-chars-test"
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "input": "Implementing a comprehensive microservice architecture with event sourcing and CQRS patterns for the distributed playground project",
+    "expected": "implementing-a-comprehensive-microservice-architecture-with-event-sourcing-and-c-19ff59bd"
+  },
+  {
+    "input": "---leading and trailing---",
+    "expected": "leading-and-trailing"
+  },
+  {
+    "input": "Order priority dropdown HIGH/MEDIUM/LOW",
+    "expected": "order-priority-dropdown-high-medium-low"
+  },
+  {
+    "input": "Migrare l'intera architettura del council-console-server da TypeScript a .NET 10 con supporto WebSocket e configurazione YAML",
+    "expected": "migrare-l-intera-architettura-del-council-console-server-da-typescript-a-net-10-b6ad638b"
+  },
+  {
+    "input": "Setup-infrastructure-for-the-new-distributed-playground-including-docker-compose-a",
+    "expected": "setup-infrastructure-for-the-new-distributed-playground-including-docker-compose-b080d744"
+  }
+]

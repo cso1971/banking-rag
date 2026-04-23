@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Console UI (Vite)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev"],
+      "port": 3003,
+      "cwd": "src/council-console-ui"
+    },
+    {
+      "name": "Console Server (.NET)",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run"],
+      "port": 8002,
+      "cwd": "src/council-console-server-dotnet"
+    },
+    {
+      "name": "Console Server (TypeScript)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["start"],
+      "port": 8002,
+      "cwd": "src/council-console-server"
+    },
+    {
+      "name": "Log Viewer (Vite)",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev"],
+      "port": 3001,
+      "cwd": "src/log-viewer"
+    }
+  ]
+}

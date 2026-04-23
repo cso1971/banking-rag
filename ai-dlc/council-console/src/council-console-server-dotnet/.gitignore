@@ -1,0 +1,30 @@
+## Build results
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## Visual Studio
+.vs/
+*.rsuser
+launchSettings.json
+
+## Rider
+.idea/
+
+## dotnet tool
+.dotnet/
+
+## Test results
+TestResults/
+coverage/

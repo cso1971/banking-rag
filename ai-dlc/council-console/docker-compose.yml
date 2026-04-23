@@ -1,0 +1,42 @@
+services:
+  # TypeScript server (original) - default profile
+  council-console-server-ts:
+    build:
+      context: ..
+      dockerfile: council-console/src/council-console-server/Dockerfile
+    profiles: ["default", "ts"]
+    ports:
+      - "${PORT:-8002}:8002"
+    environment:
+      - PORT=8002
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - ./council-models:/app/council-models
+      - council-log:/app/council-log
+    networks:
+      - council-console-network
+
+  # .NET server (new)
+  council-console-server-dotnet:
+    build:
+      context: ..
+      dockerfile: council-console/src/council-console-server-dotnet/Dockerfile
+    profiles: ["dotnet"]
+    ports:
+      - "${PORT:-8002}:8002"
+    environment:
+      - PORT=8002
+      - COUNCIL_CONSOLE_ROOT=/app
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - ./council-models:/app/council-models
+      - council-log:/app/council-log
+    networks:
+      - council-console-network
+
+volumes:
+  council-log:
+
+networks:
+  council-console-network:
+    driver: bridge

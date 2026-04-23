@@ -1,0 +1,388 @@
+{
+  "version": "2.0",
+  "categories": {
+    "IHE": {
+      "worker": "worker-ihe",
+      "output_dir": "corpus/IHE",
+      "chunker": "ihe-fhir",
+      "entries": [
+        {
+          "id": "ITI-71",
+          "name": "Get Access Token",
+          "output_file": "iti71-get-access-token.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-71.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti72-incorporate-authorization-token.md",
+          "default_layer": "multitenant",
+          "cross_boundary": true
+        },
+        {
+          "id": "ITI-72",
+          "name": "Incorporate Access Token",
+          "output_file": "iti72-incorporate-authorization-token.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-72.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti71-get-access-token.md",
+          "default_layer": "multitenant",
+          "cross_boundary": true
+        },
+        {
+          "id": "ITI-103",
+          "name": "Get Authorization Server Metadata",
+          "output_file": "iti103-get-authorization-server-metadata.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-103.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti71-get-access-token.md",
+          "default_layer": "multitenant",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-83",
+          "name": "Mobile Patient Identifier Cross-reference Query (PIXm)",
+          "output_file": "iti83-pixm-patient-identifier.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-83.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti78-pdqm-patient-demographics.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-104",
+          "name": "Patient Identity Feed FHIR (PIXm)",
+          "output_file": "iti104-patient-identity-feed-fhir.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-104.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti83-pixm-patient-identifier.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-78",
+          "name": "Patient Demographics Query for Mobile (PDQm)",
+          "output_file": "iti78-pdqm-patient-demographics.md",
+          "sources": [
+            { "url": "https://profiles.ihe.net/ITI/PDQm/ITI-78.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti83-pixm-patient-identifier.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-119",
+          "name": "Patient Demographics Match (PDQm)",
+          "output_file": "iti119-patient-demographics-match.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-119.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti78-pdqm-patient-demographics.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-65",
+          "name": "Provide Document Bundle (MHD)",
+          "output_file": "iti65-provide-document-bundle.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-65.html", "tier": 1 },
+            { "url": "https://profiles.ihe.net/ITI/MHD/ITI-65.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti67-find-document-references.md",
+          "default_layer": "standard",
+          "cross_boundary": true
+        },
+        {
+          "id": "ITI-67",
+          "name": "Find Document References (MHD)",
+          "output_file": "iti67-find-document-references.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-67.html", "tier": 1 },
+            { "url": "https://profiles.ihe.net/ITI/MHD/ITI-67.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti65-provide-document-bundle.md",
+          "default_layer": "standard",
+          "cross_boundary": true
+        },
+        {
+          "id": "ITI-68",
+          "name": "Retrieve Document (MHD)",
+          "output_file": "iti68-retrieve-document.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-68.html", "tier": 1 },
+            { "url": "https://profiles.ihe.net/ITI/MHD/ITI-68.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti43-retrieve-document-set.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "CH:MHD-1",
+          "name": "Update Document Metadata",
+          "output_file": "chmhd1-update-document-metadata.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/ch-mhd-1.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti57-update-document-set.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-18",
+          "name": "Registry Stored Query",
+          "output_file": "iti18-registry-stored-query.md",
+          "sources": [
+            { "url": "https://ehealthsuisse.github.io/EPR-by-example/RegistryStoredQuery/", "tier": 2 }
+          ],
+          "few_shot_file": "iti67-find-document-references.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-41",
+          "name": "Provide and Register Document Set-b",
+          "output_file": "iti41-provide-register-document-set.md",
+          "sources": [
+            { "url": "https://ehealthsuisse.github.io/EPR-by-example/ProvideAndRegister/", "tier": 2 }
+          ],
+          "few_shot_file": "iti65-provide-document-bundle.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-43",
+          "name": "Retrieve Document Set",
+          "output_file": "iti43-retrieve-document-set.md",
+          "sources": [
+            { "url": "https://ehealthsuisse.github.io/EPR-by-example/RetrieveDocumentSet/", "tier": 2 }
+          ],
+          "few_shot_file": "iti68-retrieve-document.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-57",
+          "name": "Update Document Set",
+          "output_file": "iti57-update-document-set.md",
+          "sources": [],
+          "few_shot_file": "iti18-registry-stored-query.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-20",
+          "name": "Record Audit Event (ATNA)",
+          "output_file": "iti20-atna-record-audit-event.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-20.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti83-pixm-patient-identifier.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-81",
+          "name": "Retrieve ATNA Audit Event",
+          "output_file": "iti81-retrieve-atna-audit-event.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-81.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti20-atna-record-audit-event.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-90",
+          "name": "Find Matching Care Services (mCSD)",
+          "output_file": "iti90-find-matching-care-services.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-90.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti67-find-document-references.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "ITI-130",
+          "name": "Care Services Feed (mCSD)",
+          "output_file": "iti130-care-services-feed.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/iti-130.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti65-provide-document-bundle.md",
+          "default_layer": "standard",
+          "cross_boundary": false
+        },
+        {
+          "id": "PPQ-3",
+          "name": "Mobile Privacy Policy Feed",
+          "output_file": "ppq3-mobile-privacy-policy-feed.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/ppq-3.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti72-incorporate-authorization-token.md",
+          "default_layer": "multitenant",
+          "cross_boundary": false
+        },
+        {
+          "id": "PPQ-4",
+          "name": "Mobile Privacy Policy Bundle Feed",
+          "output_file": "ppq4-mobile-privacy-policy-bundle-feed.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/ppq-4.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti72-incorporate-authorization-token.md",
+          "default_layer": "multitenant",
+          "cross_boundary": false
+        },
+        {
+          "id": "PPQ-5",
+          "name": "Mobile Privacy Policy Retrieve",
+          "output_file": "ppq5-mobile-privacy-policy-retrieve.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/ppq-5.html", "tier": 1 }
+          ],
+          "few_shot_file": "iti71-get-access-token.md",
+          "default_layer": "multitenant",
+          "cross_boundary": false
+        }
+      ]
+    },
+    "FHIR": {
+      "worker": "worker-fhir",
+      "output_dir": "corpus/FHIR",
+      "chunker": "ihe-fhir",
+      "entries": [
+        {
+          "id": "ch-epr-documentreference",
+          "name": "CH EPR DocumentReference Profile",
+          "output_file": "ch-epr-documentreference.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/StructureDefinition-ch-epr-documentreference.html", "tier": 1 }
+          ],
+          "default_layer": "standard"
+        },
+        {
+          "id": "ch-epr-documentmanifest",
+          "name": "CH EPR DocumentManifest Profile",
+          "output_file": "ch-epr-documentmanifest.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/StructureDefinition-ch-epr-documentmanifest.html", "tier": 1 }
+          ],
+          "default_layer": "standard"
+        },
+        {
+          "id": "ch-mhd-provide-document-bundle",
+          "name": "CH MHD Provide Document Bundle Profile",
+          "output_file": "ch-mhd-provide-document-bundle.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/StructureDefinition-ch-mhd-provide-document-bundle.html", "tier": 1 }
+          ],
+          "default_layer": "standard"
+        },
+        {
+          "id": "ch-pixm-patient",
+          "name": "CH PIXm Patient Profile",
+          "output_file": "ch-pixm-patient.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/StructureDefinition-ch-pixm-patient.html", "tier": 1 }
+          ],
+          "default_layer": "standard"
+        },
+        {
+          "id": "ch-epr-auditevent",
+          "name": "CH EPR AuditEvent Profile",
+          "output_file": "ch-epr-auditevent.md",
+          "sources": [
+            { "url": "https://fhir.ch/ig/ch-epr-fhir/StructureDefinition-ch-epr-auditevent.html", "tier": 1 }
+          ],
+          "default_layer": "standard"
+        }
+      ]
+    },
+    "legal": {
+      "worker": "worker-legal",
+      "output_dir": "corpus/legal",
+      "chunker": "legal",
+      "entries": [
+        {
+          "id": "LDEP",
+          "name": "Bundesgesetz ueber das elektronische Patientendossier (EPDG)",
+          "output_file": "epdg-de.md",
+          "sources": [
+            { "url": "https://www.fedlex.admin.ch/eli/cc/2017/205/de", "tier": 1 }
+          ],
+          "default_layer": "law",
+          "language": "de"
+        },
+        {
+          "id": "ODEP",
+          "name": "Verordnung ueber das elektronische Patientendossier (EPDV)",
+          "output_file": "epdv-de.md",
+          "sources": [
+            { "url": "https://www.fedlex.admin.ch/eli/cc/2017/206/de", "tier": 1 }
+          ],
+          "default_layer": "law",
+          "language": "de"
+        },
+        {
+          "id": "EPDV-EDI",
+          "name": "Verordnung des EDI ueber das elektronische Patientendossier (EPDV-EDI)",
+          "output_file": "epdv-edi-de.md",
+          "sources": [
+            { "url": "https://www.fedlex.admin.ch/eli/cc/2017/207/de", "tier": 1 }
+          ],
+          "default_layer": "law",
+          "language": "de"
+        }
+      ]
+    },
+    "config": {
+      "worker": "worker-config",
+      "output_dir": "corpus/config",
+      "chunker": "config",
+      "entries": [
+        {
+          "id": "oid-mapping",
+          "name": "OID and URI Mapping Table",
+          "output_file": "oid-mapping.md",
+          "sources": [],
+          "default_layer": "shared"
+        },
+        {
+          "id": "epr-endpoints",
+          "name": "EPR Reference Environment Endpoints",
+          "output_file": "epr-endpoints.md",
+          "sources": [],
+          "default_layer": "shared"
+        }
+      ]
+    },
+    "internal": {
+      "worker": "worker-internal",
+      "output_dir": "corpus/internal",
+      "chunker": "internal",
+      "entries": [
+        {
+          "id": "architecture",
+          "name": "RAG-EPD Architecture Overview",
+          "output_file": "architecture-overview.md",
+          "sources": [],
+          "default_layer": "shared",
+          "internal_source": "AGENTS.md"
+        },
+        {
+          "id": "corpus-pipeline",
+          "name": "Corpus Generation Pipeline",
+          "output_file": "corpus-generation-pipeline.md",
+          "sources": [],
+          "default_layer": "shared",
+          "internal_source": "Docs/corpus-generation-pipeline.md"
+        }
+      ]
+    }
+  }
+}

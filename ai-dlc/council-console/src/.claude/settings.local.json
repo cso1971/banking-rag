@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E '\\\\.\\(tsx?|jsx?\\)$')",
+      "Bash(find /c/Repos/ai-dlc/council-console -type f \\\\\\(-name *.test.ts -o -name *.spec.ts -o -name *.test.tsx -o -name *.spec.tsx \\\\\\))",
+      "Bash(xargs ls:*)"
+    ]
+  }
+}

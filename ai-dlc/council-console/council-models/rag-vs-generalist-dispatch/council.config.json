@@ -1,0 +1,30 @@
+{
+  "maxRounds": 2,
+  "teammateMode": "in-process",
+  "model": "sonnet",
+  "requirePlanApproval": true,
+  "agents": {
+    "coordinator": {
+      "promptFile": "agents/orchestrator.md"
+    },
+    "teammates": [
+      {
+        "name": "RAG Responder",
+        "promptFile": "agents/rag-responder.md",
+        "model": "claude-opus-4-6"
+      },
+      {
+        "name": "Generalist Responder",
+        "promptFile": "agents/generalist-responder.md",
+        "model": "claude-opus-4-6"
+      },
+      {
+        "name": "Judge",
+        "promptFile": "agents/judge.md",
+        "model": "claude-opus-4-6"
+      }
+    ]
+  },
+  "logDir": "council-log",
+  "additionalDirs": ["../../../../"]
+}

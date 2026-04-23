@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "telegram-ask": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "../../src/mcp-telegram-ask/McpTelegramAsk.csproj"
+      ],
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN}",
+        "TELEGRAM_CHAT_ID": "${TELEGRAM_CHAT_ID}"
+      }
+    }
+  }
+}

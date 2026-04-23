@@ -1,0 +1,35 @@
+{
+  "maxRounds": 2,
+  "teammateMode": "in-process",
+  "model": "sonnet",
+  "requirePlanApproval": true,
+  "agents": {
+    "coordinator": {
+      "promptFile": "agents/orchestrator.md"
+    },
+    "teammates": [
+      {
+        "name": "IHE Worker",
+        "promptFile": "agents/worker-ihe.md"
+      },
+      {
+        "name": "FHIR Worker",
+        "promptFile": "agents/worker-fhir.md"
+      },
+      {
+        "name": "Legal Worker",
+        "promptFile": "agents/worker-legal.md"
+      },
+      {
+        "name": "Internal Worker",
+        "promptFile": "agents/worker-internal.md"
+      },
+      {
+        "name": "Config Worker",
+        "promptFile": "agents/worker-config.md"
+      }
+    ]
+  },
+  "logDir": "council-log",
+  "additionalDirs": ["../../../../"]
+}

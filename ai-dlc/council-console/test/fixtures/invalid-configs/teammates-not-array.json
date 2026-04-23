@@ -1,0 +1,13 @@
+{
+  "maxRounds": 2,
+  "teammateMode": "in-process",
+  "model": "claude-sonnet-4-20250514",
+  "requirePlanApproval": false,
+  "agents": {
+    "coordinator": {
+      "promptFile": "agents/coordinator.md"
+    },
+    "teammates": "not-an-array"
+  },
+  "logDir": "council-log"
+}

@@ -1,0 +1,35 @@
+{
+  "maxRounds": 2,
+  "teammateMode": "in-process",
+  "model": "opus",
+  "requirePlanApproval": true,
+  "agents": {
+    "coordinator": {
+      "promptFile": "agents/coordinator-frame-propose.md"
+    },
+    "teammates": [
+      {
+        "name": "Regulatory Domain Analyst",
+        "promptFile": "agents/regulatory-domain-analyst.md"
+      },
+      {
+        "name": "Knowledge Architect",
+        "promptFile": "agents/knowledge-architect.md"
+      },
+      {
+        "name": "Retrieval Engineer",
+        "promptFile": "agents/retrieval-engineer.md"
+      },
+      {
+        "name": "User-Profile Advocate",
+        "promptFile": "agents/user-profile-advocate.md"
+      },
+      {
+        "name": "Compliance Risk Officer",
+        "promptFile": "agents/compliance-risk-officer.md"
+      }
+    ]
+  },
+  "logDir": "council-log",
+  "additionalDirs": ["../../../../"]
+}

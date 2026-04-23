@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "azure-devops": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@azure-devops/mcp",
+        "csolimandotnet",
+        "-d", "core", "work", "work-items"
+      ]
+    }
+  }
+}

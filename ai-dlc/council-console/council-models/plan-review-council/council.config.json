@@ -1,0 +1,35 @@
+{
+  "maxRounds": 3,
+  "teammateMode": "in-process",
+  "model": "sonnet",
+  "requirePlanApproval": true,
+  "agents": {
+    "coordinator": {
+      "promptFile": "agents/coordinator.md"
+    },
+    "teammates": [
+      {
+        "name": "User Story Writer",
+        "promptFile": "agents/user-story-writer.md"
+      },
+      {
+        "name": "Product Owner",
+        "promptFile": "agents/product-owner.md"
+      },
+      {
+        "name": "Dev Lead",
+        "promptFile": "agents/dev-lead.md"
+      },
+      {
+        "name": "Stakeholder Proxy",
+        "promptFile": "agents/stakeholder-proxy.md"
+      },
+      {
+        "name": "Devil's Advocate",
+        "promptFile": "agents/devils-advocate.md"
+      }
+    ]
+  },
+  "logDir": "council-log",
+  "additionalDirs": ["../../../../"]
+}
